@@ -9,7 +9,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://i1.sndcdn.com/artworks-Kl4K1Tjz64oQxbKp-XEAbzg-t500x500.jpg"  />
+<img data-importer="image" align="right" height="150" src="https://cdn2.steamgriddb.com/icon_thumb/061f193d29d6ec5b5c02ed242396c2a7.png"  />
 
 ###
 
