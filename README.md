@@ -9,7 +9,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://cdn2.steamgriddb.com/icon_thumb/061f193d29d6ec5b5c02ed242396c2a7.png"  />
+<img data-importer="image" align="right" height="150" src="https://upload.wikimedia.org/wikipedia/en/f/fc/Missile.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"  />
 
 ###
 
