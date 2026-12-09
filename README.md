@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/rkallwei/rkallwei/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
   <img src="https://raw.githubusercontent.com/rkallwei/rkallwei/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
 </div>
-<img data-importer="image" align="right" height="150" src="https://upload.wikimedia.org/wikipedia/en/f/fc/Missile.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"  />
+<img data-importer="image" align="right" height="150" src="https://images.nuernbergmesse.de/files/b96da4f4-8cd2-a338-968d-2bd417d1297a.png"  />
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="30" alt="android logo"  />
   <img width="12" />
